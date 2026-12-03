@@ -5,7 +5,7 @@ engine built from scratch: a BM25 inverted index and an embedding index, merged 
 built-in evaluation harness measures retrieval and answer quality on a labelled question set and shows the results
 in a dashboard.
 
-**Live demo:** _(link added after deployment)_
+**Live demo:** https://documind-07rh.onrender.com (free tier: the first visit after a quiet period takes about a minute to wake up)
 
 ![Asking a question: the answer cites page 2, and the cited passage is highlighted in the page viewer](docs/ask.png)
 
